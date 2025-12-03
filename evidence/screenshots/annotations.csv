@@ -1,0 +1,4 @@
+filename,alt_text,context
+before-validation-error.png,"Validation error shown but unclear; message does not specify that the title field is required.","Finding #1 – unclear form error feedback"
+after-validation-error.png,"Improved validation error with clearer wording; user can now understand what is required.","Fix #1 verification"
+regression-axe-report.png,"Axe DevTools scan showing 0 accessibility violations after fix was applied.","Verification Part A"
